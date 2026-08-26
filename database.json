@@ -1,0 +1,341 @@
+{
+    "rekrutacje": {
+        "capo": {
+            "id": "1787776593701",
+            "nazwa": "Capo",
+            "rolaId": "1266300590758170654",
+            "rolaNazwa": "zweryfikowany",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "utworzyl": "1112721103866052638",
+            "utworzono": "2026-08-26T20:36:33.701Z"
+        },
+        "test": {
+            "id": "1787777736767",
+            "nazwa": "test",
+            "rolaId": "1266300841204387850",
+            "rolaNazwa": "nie zweryfikowany",
+            "pytania": [
+                "czy jestes gejem",
+                "czy towja mama o tym wie"
+            ],
+            "utworzyl": "1112721103866052638",
+            "utworzono": "2026-08-26T20:55:36.767Z"
+        }
+    },
+    "podania": {
+        "1112721103866052638-1787776593701-1787776612396": {
+            "id": "1112721103866052638-1787776593701-1787776612396",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542271641147416809",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "Czy jestes glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                }
+            ],
+            "aktualnePytanie": 5,
+            "status": "zamkniete",
+            "utworzono": "2026-08-26T20:36:52.396Z",
+            "zamknieto": "2026-08-26T20:56:22.664Z"
+        },
+        "1112721103866052638-1787776593701-1787776739320": {
+            "id": "1112721103866052638-1787776593701-1787776739320",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542272173635412059",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "Czy jestes glupi",
+                    "odpowiedz": "1"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "1"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "1"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "1"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "1"
+                }
+            ],
+            "aktualnePytanie": 5,
+            "status": "odrzucone",
+            "utworzono": "2026-08-26T20:38:59.320Z",
+            "rozpatrzyl": "1112721103866052638",
+            "rozpatrzono": "2026-08-26T20:39:26.921Z"
+        },
+        "1112721103866052638-1787776593701-1787777072858": {
+            "id": "1112721103866052638-1787776593701-1787777072858",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542273572704362576",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "Czy jestes glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "tak"
+                }
+            ],
+            "aktualnePytanie": 5,
+            "status": "anulowane",
+            "utworzono": "2026-08-26T20:44:32.858Z",
+            "anulowanePrzez": "1112721103866052638",
+            "anulowano": "2026-08-26T20:46:59.051Z"
+        },
+        "1112721103866052638-1787776593701-1787777233941": {
+            "id": "1112721103866052638-1787776593701-1787777233941",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542274247886503989",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [],
+            "aktualnePytanie": 0,
+            "status": "anulowane",
+            "utworzono": "2026-08-26T20:47:13.941Z",
+            "anulowanePrzez": "1112721103866052638",
+            "anulowano": "2026-08-26T20:47:19.575Z"
+        },
+        "1256629844733595761-1787776593701-1787777645228": {
+            "id": "1256629844733595761-1787776593701-1787777645228",
+            "guildId": "1266298613110276188",
+            "userId": "1256629844733595761",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542275973397880882",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "Czy jestes glupi",
+                    "odpowiedz": "Tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "Nie"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "Nie"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "Tak"
+                },
+                {
+                    "pytanie": "Czy jestes Glupi",
+                    "odpowiedz": "Nie"
+                }
+            ],
+            "aktualnePytanie": 5,
+            "status": "zaakceptowane",
+            "utworzono": "2026-08-26T20:54:05.228Z",
+            "rozpatrzyl": "1112721103866052638",
+            "rozpatrzono": "2026-08-26T20:54:40.456Z"
+        },
+        "1112721103866052638-1787777736767-1787777749724": {
+            "id": "1112721103866052638-1787777736767-1787777749724",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787777736767",
+            "rekrutacjaNazwa": "test",
+            "channelId": "1542276411010719828",
+            "pytania": [
+                "czy jestes gejem",
+                "czy towja mama o tym wie"
+            ],
+            "odpowiedzi": [],
+            "aktualnePytanie": 0,
+            "status": "anulowane",
+            "utworzono": "2026-08-26T20:55:49.724Z",
+            "anulowanePrzez": "1112721103866052638",
+            "anulowano": "2026-08-26T20:55:54.275Z"
+        },
+        "1112721103866052638-1787776593701-1787777783064": {
+            "id": "1112721103866052638-1787776593701-1787777783064",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787776593701",
+            "rekrutacjaNazwa": "Capo",
+            "channelId": "1542276551343869972",
+            "pytania": [
+                "Czy jestes glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi",
+                "Czy jestes Glupi"
+            ],
+            "odpowiedzi": [],
+            "aktualnePytanie": 0,
+            "status": "w trakcie",
+            "utworzono": "2026-08-26T20:56:23.064Z"
+        },
+        "1112721103866052638-1787777736767-1787777790641": {
+            "id": "1112721103866052638-1787777736767-1787777790641",
+            "guildId": "1266298613110276188",
+            "userId": "1112721103866052638",
+            "rekrutacjaId": "1787777736767",
+            "rekrutacjaNazwa": "test",
+            "channelId": "1542276583362920448",
+            "pytania": [
+                "czy jestes gejem",
+                "czy towja mama o tym wie"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "czy jestes gejem",
+                    "odpowiedz": "NIE"
+                },
+                {
+                    "pytanie": "czy towja mama o tym wie",
+                    "odpowiedz": "nie bo nim nei jestem"
+                }
+            ],
+            "aktualnePytanie": 2,
+            "status": "odrzucone",
+            "utworzono": "2026-08-26T20:56:30.641Z",
+            "rozpatrzyl": "1112721103866052638",
+            "rozpatrzono": "2026-08-26T20:56:56.111Z"
+        },
+        "1256629844733595761-1787777736767-1787777856313": {
+            "id": "1256629844733595761-1787777736767-1787777856313",
+            "guildId": "1266298613110276188",
+            "userId": "1256629844733595761",
+            "rekrutacjaId": "1787777736767",
+            "rekrutacjaNazwa": "test",
+            "channelId": "1542276858714919054",
+            "pytania": [
+                "czy jestes gejem",
+                "czy towja mama o tym wie"
+            ],
+            "odpowiedzi": [
+                {
+                    "pytanie": "czy jestes gejem",
+                    "odpowiedz": "Nie"
+                },
+                {
+                    "pytanie": "czy towja mama o tym wie",
+                    "odpowiedz": "Wie, że nie ejstem gejem jak każdy kto mnie zna"
+                }
+            ],
+            "aktualnePytanie": 2,
+            "status": "odrzucone",
+            "utworzono": "2026-08-26T20:57:36.313Z",
+            "rozpatrzyl": "1112721103866052638",
+            "rozpatrzono": "2026-08-26T21:00:19.834Z"
+        }
+    },
+    "konfiguracja": {
+        "1266298613110276188": {
+            "kanalPodan": "1266299240309850122"
+        }
+    },
+    "tickety": {
+        "1266298613110276188": {
+            "1266298613110276188-1112721103866052638-1787778543644": {
+                "id": "1266298613110276188-1112721103866052638-1787778543644",
+                "guildId": "1266298613110276188",
+                "userId": "1112721103866052638",
+                "channelId": "1542279741250478174",
+                "status": "zamkniety",
+                "createdAt": "2026-08-26T21:09:03.644Z",
+                "closedBy": "1112721103866052638",
+                "closedAt": "2026-08-26T21:09:19.759Z"
+            },
+            "1266298613110276188-1112721103866052638-1787778564094": {
+                "id": "1266298613110276188-1112721103866052638-1787778564094",
+                "guildId": "1266298613110276188",
+                "userId": "1112721103866052638",
+                "channelId": "1542279827137105921",
+                "status": "zamkniety",
+                "createdAt": "2026-08-26T21:09:24.094Z",
+                "closedBy": "1112721103866052638",
+                "closedAt": "2026-08-26T21:09:43.857Z"
+            }
+        }
+    }
+}
